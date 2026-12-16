@@ -7,6 +7,7 @@
 Данные хранятся в `localStorage`, коллекцию можно выгрузить и загрузить обратно в JSON.
 
 **Демо:** <https://ryjkl1.github.io/backlog-tracker/>
+**Репозиторий:** <https://github.com/Ryjkl1/backlog-tracker>
 
 ## Возможности
 
@@ -149,21 +150,25 @@ events.js ──► state.js (действие) ──► notify() ──► mai
 
 ## Публикация
 
-### GitHub Pages через веб-интерфейс (без git и Node)
+Проект опубликован на GitHub Pages из ветки `main`, папка `/ (root)`:
+репозиторий <https://github.com/Ryjkl1/backlog-tracker>,
+сайт <https://ryjkl1.github.io/backlog-tracker/>.
+Сборка не нужна — Pages отдаёт статические файлы как есть.
+
+### Как повторить через веб-интерфейс (без git и Node)
 
 1. Откройте <https://github.com/new>, задайте имя репозитория `backlog-tracker`,
    выберите **Public** и нажмите **Create repository**.
 2. На странице пустого репозитория выберите **uploading an existing file**.
 3. Перетащите **содержимое** папки `backlog-tracker` (`index.html`, `README.md`, `serve.ps1`,
-   папки `css` и `js`) — не саму папку, иначе сайт окажется на вложенном пути.
+   `.nojekyll`, папки `css` и `js`) — не саму папку, иначе сайт окажется на вложенном пути.
+   Если загрузчик не принимает папки, загружайте по очереди:
+   `/upload` — корень, `/upload/main/css` — стили, `/upload/main/js` — модули.
 4. Нажмите **Commit changes**.
-5. Добавьте файл `.nojekyll`: **Add file → Create new file**, имя `.nojekyll`, оставьте пустым,
-   **Commit changes**. (Точка в начале имени обязательна.)
-6. **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
+5. **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
    ветка **main**, папка **/ (root)** → **Save**.
-7. Через 1–2 минуты сайт будет доступен по адресу
+6. Через 1–2 минуты сайт будет доступен по адресу
    `https://<ваш-логин>.github.io/backlog-tracker/`.
-8. Впишите эту ссылку в начало этого README вместо `USERNAME`.
 
 ES-модули, `localStorage` и скачивание JSON на GitHub Pages работают без дополнительной настройки.
 
