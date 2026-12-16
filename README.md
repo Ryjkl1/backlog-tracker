@@ -6,8 +6,8 @@
 Без фреймворков и сборки — только HTML, CSS и JavaScript на нативных API браузера.
 Данные хранятся в `localStorage`, коллекцию можно выгрузить и загрузить обратно в JSON.
 
-**Демо:** <https://ryjkl1.github.io/backlog-tracker/>
-**Репозиторий:** <https://github.com/Ryjkl1/backlog-tracker>
+- **Демо:** <https://ryjkl1.github.io/backlog-tracker/>
+- **Репозиторий:** <https://github.com/Ryjkl1/backlog-tracker>
 
 ## Возможности
 
