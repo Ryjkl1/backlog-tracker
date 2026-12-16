@@ -1,0 +1,81 @@
+/* Модальное окно <dialog> и его анимация. */
+
+.modal {
+  /* Глобальный сброс `* { margin: 0 }` отменяет нативное `margin: auto` у <dialog>,
+     из-за чего окно прилипает к верхнему левому углу. Возвращаем центрирование. */
+  margin: auto;
+  width: min(520px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-lg);
+}
+
+.modal::backdrop {
+  background: rgba(10, 12, 20, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.modal[open] {
+  animation: modal-in 180ms ease both;
+}
+
+.modal[open]::backdrop {
+  animation: fade-in 180ms ease both;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.modal__form {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 22px 14px;
+}
+
+.modal__title {
+  font-size: 1.15rem;
+}
+
+.modal__head .icon-btn {
+  width: 34px;
+  height: 34px;
+  font-size: 0.95rem;
+}
+
+.modal__body {
+  display: grid;
+  gap: 14px;
+  max-height: min(66vh, 520px);
+  padding: 2px 22px 4px;
+  overflow-y: auto;
+}
+
+.modal__foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 16px 22px 20px;
+  border-top: 1px solid var(--border);
+}

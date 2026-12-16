@@ -1,0 +1,115 @@
+/* Палитра и токены оформления. Всё остальное ссылается только на переменные. */
+
+:root {
+  color-scheme: light;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  --bg: #f4f5fa;
+  --bg-translucent: rgba(244, 245, 250, 0.82);
+  --bg-glow-1: rgba(99, 102, 241, 0.18);
+  --bg-glow-2: rgba(168, 85, 247, 0.10);
+
+  --surface: #ffffff;
+  --surface-2: #f7f8fc;
+  --surface-3: #eceefa;
+
+  --text: #171a24;
+  --text-muted: #5f6678;
+  --text-faint: #676e81;
+
+  --border: #e2e5f0;
+  --border-strong: #cdd2e3;
+
+  --accent: #5b5bd6;
+  --accent-strong: #4747c2;
+  --accent-2: #a855f7;
+  --accent-soft: rgba(91, 91, 214, 0.12);
+  --on-accent: #ffffff;
+
+  /* Тост инвертирует тему, поэтому у него своя палитра:
+     ссылка действия должна проходить контраст 4.5:1 на этом фоне. */
+  --toast-bg: #171a24;
+  --toast-fg: #f4f5fa;
+  --toast-action: #b9b9ff;
+  --toast-action-hover: rgba(185, 185, 255, 0.16);
+
+  --star: #f5a524;
+  --star-off: #c9cedd;
+
+  --success: #0f6b45;
+  --success-soft: rgba(15, 107, 69, 0.14);
+  --warning: #82540e;
+  --warning-soft: rgba(130, 84, 14, 0.16);
+  --danger: #a82a22;
+  --danger-soft: rgba(168, 42, 34, 0.12);
+  --info: #1b5c9e;
+  --info-soft: rgba(27, 92, 158, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(20, 24, 40, 0.06), 0 1px 3px rgba(20, 24, 40, 0.05);
+  --shadow-md: 0 12px 30px -14px rgba(23, 26, 36, 0.30), 0 2px 8px rgba(23, 26, 36, 0.06);
+  --shadow-lg: 0 40px 80px -40px rgba(16, 20, 40, 0.45);
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --ring: 0 0 0 3px var(--accent-soft);
+  --transition: 160ms ease;
+
+  --progress-from: #6366f1;
+  --progress-to: #a855f7;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #0d0f16;
+  --bg-translucent: rgba(13, 15, 22, 0.82);
+  --bg-glow-1: rgba(99, 102, 241, 0.22);
+  --bg-glow-2: rgba(168, 85, 247, 0.14);
+
+  --surface: #151925;
+  --surface-2: #1b2030;
+  --surface-3: #232a3d;
+
+  --text: #eef1f9;
+  --text-muted: #a3acc4;
+  --text-faint: #7d869e;
+
+  --border: #262d40;
+  --border-strong: #35405a;
+
+  --accent: #8d8df7;
+  --accent-strong: #a5a5ff;
+  --accent-2: #c084fc;
+  --accent-soft: rgba(141, 141, 247, 0.16);
+  --on-accent: #10121a;
+
+  --toast-bg: #eef1f9;
+  --toast-fg: #171a24;
+  --toast-action: #3f3fb0;
+  --toast-action-hover: rgba(63, 63, 176, 0.12);
+
+  --star: #f7b955;
+  --star-off: #3a4257;
+
+  --success: #43d491;
+  --success-soft: rgba(67, 212, 145, 0.14);
+  --warning: #f0b357;
+  --warning-soft: rgba(240, 179, 87, 0.14);
+  --danger: #ff7a70;
+  --danger-soft: rgba(255, 122, 112, 0.14);
+  --info: #6cb6ff;
+  --info-soft: rgba(108, 182, 255, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.40);
+  --shadow-md: 0 18px 40px -20px rgba(0, 0, 0, 0.80);
+  --shadow-lg: 0 50px 100px -50px #000000;
+
+  --ring: 0 0 0 3px rgba(141, 141, 247, 0.25);
+
+  --progress-from: #8d8df7;
+  --progress-to: #c084fc;
+}
